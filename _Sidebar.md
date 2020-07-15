@@ -1,1 +1,1 @@
-DB Schema
+[DB Schema](DB Schema)
